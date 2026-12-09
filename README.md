@@ -8,3 +8,14 @@ A simple, interactive digital Halloween-themed card created using Python. Develo
 - User interactions to make digital card engaging and interactive
 
 ## Installation & Setup
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/bailey-samonte/HalloweenCard.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd HalloweenCard
+3. Run Python file:
+   ```bash
+   python fallGreeting.py
+   ```
